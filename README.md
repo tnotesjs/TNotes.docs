@@ -8,9 +8,8 @@
 - Desk 里新建库、写笔记、预览站点
 - Markdown 扩展（公式、Mermaid、Swiper、Mindmap、Footprints…）
 - GitHub Pages 用 `tnotes-ssg` 构建
-- 一些迭代记录和旧 core 归档笔记
 
-日常编辑请用 Desk 打开本仓库，不要再用 `@tnotesjs/core` / VitePress。
+日常编辑请用 Desk 打开本仓库。
 
 ## Desk 使用说明
 
@@ -20,9 +19,6 @@
 - [Markdown 语法](notes/0044.%20Desk%20支持的%20Markdown%20语法.md) · [扩展语法与组件](notes/0045.%20Desk%20扩展语法与组件.md)
 - [Desk 命令与快捷键](notes/0046.%20Desk%20命令与快捷键.md) · [CLI 命令](notes/0047.%20TNotes%20CLI%20命令参考.md)
 - [应用设置](notes/0048.%20desk%20配置.md) · [知识库与笔记配置](notes/0049.%20知识库与笔记配置参考.md)
-- [历史说明修订对照](notes/0050.%20Desk%20历史说明修订对照.md)
-
-旧 core 教程和历史截图仍保留；与上述参考冲突时，以当前实现及对应版本说明为准。
 
 ## `TNotes.xxx` 知识库
 
